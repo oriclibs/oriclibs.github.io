@@ -11,9 +11,9 @@ hide:
 -  __zx02__ v2025.4
 <br>Released date : Unknown
 [:fontawesome-solid-arrow-right: ](zx02/2025.4)
--  __socketlib__ v2025.4
-<br>Released date : Unknown
-[:fontawesome-solid-arrow-right: ](socketlib/2025.4)
+-  __socketlib__ v2027.1
+<br>Released date : 2026-12-10 15:27:10
+[:fontawesome-solid-arrow-right: ](socketlib/2027.1)
 -  __sdllib__ v2025.4
 <br>Released date : 2025-11-30 22:15:27
 [:fontawesome-solid-arrow-right: ](sdllib/2025.4)
