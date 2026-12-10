@@ -15,6 +15,10 @@ on:
       pck_name:
         description: 'pck'
         required: true
+      pck_action:
+        description: 'Action sur le package (add ou delete)'
+        required: false
+        default: 'add'
 
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
