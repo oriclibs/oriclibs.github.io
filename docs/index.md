@@ -8,6 +8,9 @@ hide:
 [Download bpm (for pc cross dev)](https://orix-software.github.io/bpm/installation/){ .md-button } [Bpm documentation (for pc cross dev)](https://orix-software.github.io/bpm/){ .md-button }
 
 <div class="grid cards" markdown>
+-  __zx02lib__ v2026.4
+<br>Released date : 2026-12-17 13:31:26
+[:fontawesome-solid-arrow-right: ](zx02lib/2026.4)
 -  __zx02__ v2025.4
 <br>Released date : Unknown
 [:fontawesome-solid-arrow-right: ](zx02/2025.4)
