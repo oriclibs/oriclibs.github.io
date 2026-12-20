@@ -18,7 +18,7 @@ hide:
 <br>Released date : 2026-12-17 13:25:35
 [:fontawesome-solid-arrow-right: ](usblib/2026.4)
 -  __tarlib__ v2027.1
-<br>Released date : 2026-12-20 17:11:39
+<br>Released date : 2026-12-20 17:24:54
 [:fontawesome-solid-arrow-right: ](tarlib/2027.1)
 -  __socketlib__ v2027.1
 <br>Released date : 2026-12-10 20:36:06
