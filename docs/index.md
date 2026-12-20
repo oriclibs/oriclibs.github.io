@@ -9,7 +9,7 @@ hide:
 
 <div class="grid cards" markdown>
 -  __zx02lib__ v2027.1
-<br>Released date : 2026-12-20 21:42:45
+<br>Released date : 2026-12-20 23:35:57
 [:fontawesome-solid-arrow-right: ](zx02lib/2027.1)
 -  __zx02__ v2025.4
 <br>Released date : Unknown
