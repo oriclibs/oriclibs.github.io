@@ -38,9 +38,9 @@ hide:
 -  __curllib__ v2026.1
 <br>Released date : 2026-01-25 22:07:44
 [:fontawesome-solid-arrow-right: ](curllib/2026.1)
--  __ch395lib__ v2024.4
-<br>Released date : Unknown
-[:fontawesome-solid-arrow-right: ](ch395lib/2024.4)
+-  __ch395lib__ v2026.4
+<br>Released date : 2026-12-20 00:27:21
+[:fontawesome-solid-arrow-right: ](ch395lib/2026.4)
 -  __ch376lib__ v2025.4
 <br>Released date : 2025-11-23 21:14:18
 [:fontawesome-solid-arrow-right: ](ch376lib/2025.4)
