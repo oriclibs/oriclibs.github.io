@@ -26,6 +26,9 @@ hide:
 -  __sdllib__ v2025.4
 <br>Released date : 2025-11-30 22:15:27
 [:fontawesome-solid-arrow-right: ](sdllib/2025.4)
+-  __pkgmgr__ v2026.4
+<br>Released date : 2026-12-23 14:47:42
+[:fontawesome-solid-arrow-right: ](pkgmgr/2026.4)
 -  __pbarlib__ v2026.6
 <br>Released date : 2026-12-19 09:54:55
 [:fontawesome-solid-arrow-right: ](pbarlib/2026.6)
