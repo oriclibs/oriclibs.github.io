@@ -35,6 +35,9 @@ hide:
 -  __inetlib__ v2025.1
 <br>Released date : Unknown
 [:fontawesome-solid-arrow-right: ](inetlib/2025.1)
+-  __dpkglib__ v2026.4
+<br>Released date : 2026-12-23 14:19:15
+[:fontawesome-solid-arrow-right: ](dpkglib/2026.4)
 -  __curllib__ v2026.4
 <br>Released date : 2026-12-23 13:32:42
 [:fontawesome-solid-arrow-right: ](curllib/2026.4)
