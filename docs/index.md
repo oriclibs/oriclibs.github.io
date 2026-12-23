@@ -35,9 +35,9 @@ hide:
 -  __inetlib__ v2025.1
 <br>Released date : Unknown
 [:fontawesome-solid-arrow-right: ](inetlib/2025.1)
--  __curllib__ v2026.1
-<br>Released date : 2026-01-25 22:07:44
-[:fontawesome-solid-arrow-right: ](curllib/2026.1)
+-  __curllib__ v2026.4
+<br>Released date : 2026-12-23 13:32:42
+[:fontawesome-solid-arrow-right: ](curllib/2026.4)
 -  __ch395lib__ v2026.4
 <br>Released date : 2026-12-20 00:27:21
 [:fontawesome-solid-arrow-right: ](ch395lib/2026.4)
