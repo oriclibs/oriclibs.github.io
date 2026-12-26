@@ -17,6 +17,9 @@ hide:
 -  __usblib__ v2026.4
 <br>Released date : 2026-12-17 13:25:35
 [:fontawesome-solid-arrow-right: ](usblib/2026.4)
+-  __usbcore__ v2026.4
+<br>Released date : 2026-12-26 20:55:15
+[:fontawesome-solid-arrow-right: ](usbcore/2026.4)
 -  __tarlib__ v2027.1
 <br>Released date : 2026-12-20 23:46:15
 [:fontawesome-solid-arrow-right: ](tarlib/2027.1)
