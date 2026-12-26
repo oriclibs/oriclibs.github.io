@@ -20,6 +20,9 @@ hide:
 -  __tarlib__ v2027.1
 <br>Released date : 2026-12-20 23:46:15
 [:fontawesome-solid-arrow-right: ](tarlib/2027.1)
+-  __systemd__ v2026.4
+<br>Released date : 2026-12-26 20:24:04
+[:fontawesome-solid-arrow-right: ](systemd/2026.4)
 -  __socketlib__ v2027.1
 <br>Released date : 2026-12-10 20:36:06
 [:fontawesome-solid-arrow-right: ](socketlib/2027.1)
